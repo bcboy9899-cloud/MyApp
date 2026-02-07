@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LearnLoop E-Learning</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <div class="logo">LearnLoop</div>
+        <div class="nav-links">
+          <a href="#courses">Courses</a>
+          <a href="#paths">Learning Paths</a>
+          <a href="#success">Success</a>
+        </div>
+        <button class="primary">Start Learning</button>
+      </nav>
+      <div class="hero-content">
+        <div>
+          <p class="badge">Personalized e-learning platform</p>
+          <h1>Build skills that stick with guided learning paths.</h1>
+          <p class="subhead">
+            LearnLoop blends bite-sized lessons, hands-on practice, and coaching to
+            help teams and individuals master new skills faster.
+          </p>
+          <div class="cta-row">
+            <button class="primary">Browse courses</button>
+            <button class="ghost">View demo</button>
+          </div>
+          <div class="stats">
+            <div>
+              <strong>220+</strong>
+              <span>Courses</span>
+            </div>
+            <div>
+              <strong>41k</strong>
+              <span>Learners</span>
+            </div>
+            <div>
+              <strong>94%</strong>
+              <span>Completion</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h2>Today&#39;s Learning Plan</h2>
+          <ul>
+            <li>
+              <span class="pill">Micro-lesson</span>
+              Understanding the growth mindset
+            </li>
+            <li>
+              <span class="pill">Practice</span>
+              Reflective journaling exercise
+            </li>
+            <li>
+              <span class="pill">Coaching</span>
+              1:1 feedback session with a mentor
+            </li>
+          </ul>
+          <button class="primary full">Resume session</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="courses" class="section">
+        <div class="section-heading">
+          <div>
+            <h2>Explore top courses</h2>
+            <p>Filter by focus area and discover what&#39;s next on your roadmap.</p>
+          </div>
+          <div class="filters" role="group" aria-label="Course filters">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="leadership">Leadership</button>
+            <button class="filter" data-filter="product">Product</button>
+            <button class="filter" data-filter="data">Data</button>
+          </div>
+        </div>
+        <div class="course-grid" id="courseGrid"></div>
+      </section>
+
+      <section id="paths" class="section alt">
+        <h2>Learning paths designed for impact</h2>
+        <div class="path-grid">
+          <article>
+            <h3>Leadership Accelerator</h3>
+            <p>Grow confidence with executive coaching and decision-making labs.</p>
+            <span>8 weeks · 16 modules</span>
+          </article>
+          <article>
+            <h3>Product Builder</h3>
+            <p>Master discovery, roadmapping, and cross-functional alignment.</p>
+            <span>6 weeks · 12 modules</span>
+          </article>
+          <article>
+            <h3>Data Storytelling</h3>
+            <p>Turn complex insights into compelling narratives and dashboards.</p>
+            <span>5 weeks · 10 modules</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="success" class="section">
+        <div class="success-card">
+          <div>
+            <h2>Teams are shipping faster with LearnLoop</h2>
+            <p>
+              "Our completion rates doubled after switching to LearnLoop. The mix of
+              coaching and practice makes it feel effortless." — Priya, L&amp;D Director
+            </p>
+          </div>
+          <button class="ghost">Read case studies</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <strong>LearnLoop</strong>
+        <p>Smart learning experiences for modern teams.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Accessibility</a>
+        <a href="#">Support</a>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
